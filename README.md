@@ -1,0 +1,2 @@
+# Delgash.gaming
+delgash2
